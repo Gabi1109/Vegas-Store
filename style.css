@@ -1,0 +1,491 @@
+/* Estilos gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #ffffff, #ffe4e4);
+  color: #1f1f1f;
+}
+
+
+header {
+  width: 100%;
+  height: 130px;
+  background: linear-gradient(to right, #000000, #EA2A7F, #f7aefd);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+header #logo {
+  flex: 0 1 auto;
+  display: flex;
+  align-items: center;
+}
+
+header img {
+  max-height: 100px;
+  object-fit: contain;
+}
+
+#openMenu, #closeMenu {
+  border: none;
+  background: none;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 0 5px;
+  cursor: pointer;
+  display: none;
+  color: #8a1248;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 18pt;
+  text-decoration: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #EA2A7F;
+}
+
+main {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(to bottom right, #fcfcfc, #ffe6f0);
+}
+
+.container-principal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 100%;
+  /* Adicionado para centralizar o container principal em telas muito grandes */
+  max-width: 1780px; /* Limita a largura máxima do conteúdo principal */
+  margin: 0 auto; /* Centraliza o container na página */
+}
+
+.video-top {
+  flex: 1;
+  min-width: 300px;
+  max-width: 535px;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.274);
+}
+
+.lado-direito {
+  flex: 1;
+  width: 100%;
+  max-width: calc(100% - 535px - 40px); /* Ocupa o restante do espaço com limite */
+  display: flex;
+  flex-direction: column;
+  gap: 65px;
+}
+
+.texto-apresentacao h1 {
+  font-size: 36px;
+  color: #EA2A7F;
+}
+
+.texto-apresentacao h2 {
+  font-size: 24px;
+  color: #8a1248;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.texto-apresentacao p {
+  font-size: 18px;
+  color: #333333;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.banner-promocao {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.banner-promocao h3 {
+  color: #EA2A7F;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.banner-promocao p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #8a1248;
+}
+
+.carrossel-imagens {
+  position: relative;
+  width: 100%;
+  max-width: 2000px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.carrossel-container {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carrossel-container img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+button.voltar, button.avançar {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+button.voltar {
+  left: 10px;
+}
+
+button.avançar {
+  right: 10px;
+}
+
+button.voltar:hover, button.avançar:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+footer {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to right, black, #EA2A7F, #f7aefd);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.redes-sociais {
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.redes-sociais a {
+  color: white;
+  font-size: 24px;
+  transition: 0.3s;
+  text-decoration: none;
+  padding: 5px 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Estilo para os ícones */
+.redes-sociais i {
+  font-size: 36px;
+  color: white;
+}
+
+.instagram,.whatsapp {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.instagram:hover {
+  background: linear-gradient(45deg, #D62976, #F58529);
+  color: white;
+}
+
+.whatsapp:hover {
+  background: linear-gradient(45deg, #25D366, #128C7E);
+  color: white;
+}
+
+/* Estilo para destaque temporário dos ícones de redes sociais */
+.redes-sociais a.highlight-social {
+  /* Garante que o ícone comece na cor branca padrão do footer e transicione */
+  transition: all 0.3s ease-out; /* Transição para suavizar a entrada da animação */
+}
+
+/* Animação específica para o Instagram */
+.instagram.highlight-social {
+  animation: instagram-fill-pulse 1.5s ease-out forwards;
+}
+
+/* Animação específica para o WhatsApp */
+.whatsapp.highlight-social {
+  animation: whatsapp-fill-pulse 1.5s ease-out forwards;
+}
+
+/* Keyframes para o BRILHO TOTAL do ÍCONE do Instagram */
+@keyframes instagram-fill-pulse {
+  0% {
+    transform: scale(1);
+    color: white; /* Cor inicial do ícone */
+    background: transparent; /* Fundo inicial transparente (do círculo) */
+    filter: drop-shadow(0 0 0 rgba(214, 41, 118, 0));
+  }
+  50% {
+    transform: scale(1.25); /* Aumenta um pouco mais para um efeito de pulso forte */
+    color: white; /* Mantém a cor do ícone branca ou mude para preto se preferir sobre a cor do insta */
+    background: linear-gradient(45deg, #D62976, #F58529); /* Preenche o fundo com o degradê do Instagram */
+    filter: drop-shadow(0 0 15px rgba(214, 41, 118, 1)) /* Brilho intenso da cor principal */
+            drop-shadow(0 0 30px rgba(245, 133, 41, 0.8)); /* Brilho difuso da cor secundária */
+  }
+  100% {
+    transform: scale(1);
+    color: white; /* Volta à cor inicial */
+    background: transparent; /* Volta ao fundo inicial transparente */
+    filter: drop-shadow(0 0 0 rgba(214, 41, 118, 0));
+  }
+}
+
+/* Keyframes para o BRILHO TOTAL do ÍCONE do WhatsApp */
+@keyframes whatsapp-fill-pulse {
+  0% {
+    transform: scale(1);
+    color: white;
+    background: transparent;
+    box-shadow: 0 0 0 rgba(37, 211, 102, 0); /* Sombra inicial transparente */
+  }
+  50% {
+    transform: scale(1.25);
+    color: white;
+    background: linear-gradient(45deg, #25D366, #128C7E); /* Preenche o fundo com o degradê do WhatsApp */
+  }
+  100% {
+    transform: scale(1);
+    color: white;
+    background: transparent;
+    box-shadow: 0 0 0 rgba(37, 211, 102, 0); /* Volta ao normal, sem sombra visível */
+  }
+}
+
+
+.texto-produto{
+  text-align: center;
+  background: linear-gradient(to right, #000000, #EA2A7F, #f799df);
+  border-radius: 20px;
+  color: #1f1f1f; 
+  padding: 20px 20px 10px; /* Adiciona padding para o título da seção */
+  margin-top: 50px; /* Mais espaço antes da seção de produtos */
+  margin-bottom: 5px; /* Espaço abaixo do título da seção */ 
+  width: 100%;
+}
+
+.texto-produto h1 {
+  font-size: 2.4em; /* Título maior */
+  font-weight: 700; /* Mais negrito */
+  letter-spacing: 1.5px; /* Leve espaçamento entre as letras */
+  color: #ffffff; /* Cor principal da paleta para o título */
+  position: relative; /* Para a linha de destaque */
+  display: inline-block; /* Para aplicar a linha abaixo do texto */
+  padding-bottom: 15px; /* Espaçamento entre o texto e a linha */
+  
+}
+
+ .texto-produto h1::after { /* Linha de destaque abaixo do título */
+  content: '';
+  display: block;
+  width: 120px; /* Largura da linha */
+  height: 4px; /* Espessura da linha */
+  background: linear-gradient(to right, #ececec, #fab8ec); /* Degradê na linha */
+  margin: 10px auto 0; /* Centraliza a linha e dá espaço superior */
+  border-radius: 3px; /* Cantos arredondados para a linha */
+}
+
+.produtos-geral {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Cria colunas responsivas */
+  justify-content: center;
+  padding: 60px;
+  gap: 50px;
+}
+
+.produtos {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 330px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  position:relative;
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/*Efeito de "pulo" ao passar o mouse*/
+.produtos:hover {
+  transform: translateY(-8px); /* Move o produto 8px para cima */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Aumenta a sombra para dar profundidade */
+}
+
+.produto-imagem {
+  width: 100%;
+  border-radius: 10px;
+  height: 290px; /* Altura fixa para as imagens */
+  object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+  margin-bottom: 15px; /* Espaço abaixo da imagem */
+}
+
+.titulo-produto {
+  font-size: 18px; /* Aumenta o tamanho da fonte do título */
+  font-weight: 600; /* Deixa o título mais destacado */
+  margin: 10px 0;
+  color: #333;
+}
+
+.preco-produto {
+  font-size: 16px;
+  margin: 10px 0 20px; /* Mais espaço para os preços */
+}
+
+.antigo-preco {
+  text-decoration: line-through;
+  color: #777;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.novo-preco {
+  color: #e91e63;
+  font-weight: bold;
+  font-size: 18px; /* Destaca o novo preço */
+}
+
+.botao-de-compra {
+  background-color: #fe3377;
+  color: white;
+  border: none;
+  padding: 12px 20px; /* Aumenta o padding do botão */
+  border-radius: 8px; /* Bordas mais arredondadas para o botão */
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px; /* Aumenta o tamanho da fonte do botão */
+  transition: background-color 0.3s ease; /* Transição suave para o hover do botão */
+}
+
+.botao-de-compra:hover {
+  background-color: #af1e4e;
+}
+
+#contato.whatsap{
+  background-color: #8a1248;
+}
+
+
+
+@media only screen and (max-width: 923px) {
+  nav {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000, #EA2A7F, #ffffff);
+    align-items: center;
+    justify-content: center;
+    display: none;
+    opacity: 0;
+    transition: 0.3s;
+  }
+
+  #openMenu, #closeMenu {
+    display: block;
+  }
+
+  #openMenu {
+    margin-left: auto;
+  }
+
+  #closeMenu {
+    position: fixed;
+    right: 15px;
+    top: 15px;
+  }
+
+  .container-principal {
+    flex-direction: column;
+    align-items: center;
+    /* Remove o max-width e margin para telas menores para que o container possa ocupar toda a largura */
+    max-width: none; 
+    margin: 0;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .video-top {
+    max-width: 90%;
+  }
+
+  .lado-direito{
+    max-width: 90%;
+    gap: 30px;
+  }
+   /* Ajuste de fontes para telas menores */
+  .texto-apresentacao h1 {
+    font-size: 30px;
+  }
+  .texto-apresentacao h2 {
+    font-size: 20px;
+  }
+  .texto-apresentacao p {
+    font-size: 16px;
+  }
+  .banner-promocao h3 {
+    font-size: 20px;
+  }
+  .texto-produto h1 {
+    font-size: 2em; /* Título dos produtos um pouco menor em mobile */
+  }
+}
